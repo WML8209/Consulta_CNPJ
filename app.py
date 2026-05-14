@@ -17,7 +17,7 @@ SHARE_TOKEN = "gn672Ad4CF8N6TK"
 
 CONNECT_TIMEOUT  = 20
 LIST_TIMEOUT     = 45               # timeout para listagem WebDAV
-READ_TIMEOUT     = 600              # timeout por leitura de bloco (10 min p/ arquivos grandes)
+READ_TIMEOUT     = 120              # timeout por leitura de bloco (10 min p/ arquivos grandes)
 CHUNK_SIZE       = 4 * 1024 * 1024  # 4 MB por bloco de download
 PANDAS_CHUNKSIZE = 500_000          # linhas por chunk de leitura pandas
 MAX_WORKERS      = 5                # downloads paralelos simultâneos
